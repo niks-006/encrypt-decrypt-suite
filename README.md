@@ -1,1 +1,1 @@
-# encrypt-decrypt-suite
+A cybersecurity-focused encryption and decryption system that secures sensitive files using strong cryptographic algorithms, simulating real-world data protection, confidentiality, and secure information exchange workflows.
